@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "aleskadata": {
+      "type": "http",
+      "url": "https://mcp.aleskadata.com/mcp",
+      "oauth": {
+        "clientId": "aleska-mcp-claude",
+        "callbackPort": 14560,
+        "scopes": "aleska.read offline_access"
+      }
+    }
+  }
+}
