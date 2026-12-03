@@ -11,7 +11,6 @@ en el servidor, no en este repositorio.
 ```text
 .
 ├── .claude-plugin/
-│   ├── icon.png            Icono de ALESKAData
 │   ├── marketplace.json    Catálogo que apunta al plugin en la raíz
 │   └── plugin.json         Nombre, versión y metadatos del plugin
 ├── skills/aleskadata/
