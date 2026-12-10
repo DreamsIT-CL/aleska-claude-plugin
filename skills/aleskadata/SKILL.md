@@ -15,12 +15,12 @@ por las herramientas.
 Todas las herramientas requieren la sesión OAuth del usuario en ALESKA Identity.
 
 - Si las herramientas del servidor `aleskadata` no aparecen, o una llamada
-  responde que falta autenticación (`invalid_token`, 401, sesión revocada),
+  responde que falta autenticación (error de autorización, 401 o sesión revocada),
   **detente** y pide al usuario que inicie sesión en el conector ALESKAData
   de su cliente de Claude.
 - Ante `insufficient_scope`, explica que la cuenta necesita permiso de
   lectura para la consulta y detén los reintentos.
-- No pidas contraseñas ni tokens en el chat y no intentes otra cuenta.
+- No pidas contraseñas ni credenciales en el chat y no intentes otra cuenta.
 - Tras iniciar sesión, reintenta la misma consulta.
 
 ## 2. Confirmar el proyecto
@@ -34,8 +34,8 @@ por el usuario en esta conversación.
 - **Sin vistas (Claude Code, o si la vista no aparece):** usa
   `get_project_selector_text` (compañía → nodo → proyecto, pasando
   `companyId` y `branchId` según avanza), muestra los ítems numerados, espera
-  la elección en cada nivel y valida con `select_project_text` y
-  `confirmedByUser=true`.
+  la elección en cada nivel y valida con `select_project_text`, con
+  `confirmedByUser` en verdadero.
 - No elijas por el usuario aunque haya una sola opción. No deduzcas el
   proyecto del perfil, de una mención `@` ni de otro chat. Reutiliza la
   selección confirmada mientras siga en esta conversación; para cambiarla,
@@ -74,11 +74,11 @@ Reglas:
 - Usa solo IDs devueltos en esta conversación y mantén juntos `companyId`,
   `branchId` y `projectId` de la misma selección.
 - Para la matriz TML usa el `plannedAssetMethodId` de `list_planned_parts`.
-  `S/A` solo con `pointStatus = 3`; `null` es sin medición. Ante un error,
+  `S/A` solo cuando `pointStatus` vale 3; `null` es sin medición. Ante un error,
   informa el error y su `requestId`; no fabriques mediciones.
 - Respeta los métodos que devuelve la API; una parte sin métodos visibles no
   prueba que no tenga planificación.
-- Los PDF y ZIP se entregan como enlaces HTTPS temporales; indícalo.
+- Los PDF y ZIP se entregan como enlaces temporales; indícalo.
 
 ## 4. Vistas interactivas (MCP Apps)
 

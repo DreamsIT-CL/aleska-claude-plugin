@@ -1,16 +1,15 @@
 {
   "name": "aleskadata",
   "displayName": "ALESKAData",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Consulta proyectos, equipos, inspecciones y reportes autorizados de ALESKAData mediante su MCP remoto con OAuth.",
   "author": {
     "name": "Esteban Fuentealba"
   },
   "homepage": "https://aleskadata.com/",
-  "repository": "https://github.com/DreamsIT-CL/aleska-claude-plugin",
   "license": "MIT",
   "keywords": ["aleskadata", "iqs", "inspecciones", "tml", "mcp"],
-  "documentationUrl": "https://github.com/DreamsIT-CL/aleska-claude-plugin#readme",
+  "documentationUrl": "https://aleskadata.com/",
   "supportUrl": "https://aleskadata.com/contacto/",
   "privacyPolicyUrl": "https://app.aleskadata.com/privacy-policy.html",
   "termsOfServiceUrl": "https://app.aleskadata.com/tos.html"
