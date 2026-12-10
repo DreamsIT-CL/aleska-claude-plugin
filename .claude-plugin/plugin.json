@@ -1,11 +1,10 @@
 {
   "name": "aleskadata",
   "displayName": "ALESKAData",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Consulta proyectos, equipos, inspecciones y reportes autorizados de ALESKAData mediante su MCP remoto con OAuth.",
   "author": {
-    "name": "Esteban Fuentealba",
-    "email": "efuentealba@json.cl"
+    "name": "Esteban Fuentealba"
   },
   "homepage": "https://aleskadata.com/",
   "repository": "https://github.com/DreamsIT-CL/aleska-claude-plugin",

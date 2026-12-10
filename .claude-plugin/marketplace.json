@@ -2,8 +2,7 @@
   "name": "aleskadata-plugins",
   "description": "Plugins de ALESKAData para Claude.",
   "owner": {
-    "name": "Esteban Fuentealba",
-    "email": "efuentealba@json.cl"
+    "name": "Esteban Fuentealba"
   },
   "plugins": [
     {

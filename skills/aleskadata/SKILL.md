@@ -6,9 +6,9 @@ description: Consultar ALESKAData (proyectos, equipos y partes, WhatsHappening, 
 # ALESKAData
 
 Las herramientas, las vistas y las reglas detalladas vienen del servidor MCP
-`aleskadata` (`https://mcp.aleskadata.com/mcp`); sus instrucciones de servidor
-mandan sobre este skill. Este skill fija el orden de trabajo en Claude. Nunca
-inventes datos ni IDs que no hayan devuelto las herramientas.
+`aleskadata`. Sus instrucciones tienen prioridad sobre esta guía, que fija
+el orden de trabajo en Claude. Usa solo datos e identificadores devueltos
+por las herramientas.
 
 ## 1. Autenticación (siempre primero)
 
@@ -16,13 +16,10 @@ Todas las herramientas requieren la sesión OAuth del usuario en ALESKA Identity
 
 - Si las herramientas del servidor `aleskadata` no aparecen, o una llamada
   responde que falta autenticación (`invalid_token`, 401, sesión revocada),
-  **detente** y pide al usuario que inicie sesión antes de seguir:
-  - **Claude Code:** ejecutar `/mcp`, elegir `plugin:aleskadata:aleskadata`
-    y **Authenticate** (o `claude mcp login` desde la terminal).
-  - **Claude (web, escritorio, móvil):** *Ajustes → Conectores → ALESKAData →
-    Conectar*.
-- `insufficient_scope` significa que la cuenta no tiene `aleska.read`: no
-  reintentes; explícalo.
+  **detente** y pide al usuario que inicie sesión en el conector ALESKAData
+  de su cliente de Claude.
+- Ante `insufficient_scope`, explica que la cuenta necesita permiso de
+  lectura para la consulta y detén los reintentos.
 - No pidas contraseñas ni tokens en el chat y no intentes otra cuenta.
 - Tras iniciar sesión, reintenta la misma consulta.
 
@@ -50,7 +47,7 @@ En Claude, las menciones de ALESKAData se adjuntan desde el menú **+ →
 ALESKAData**: muestra el proyecto guardado para menciones (el último
 validado con `select_project` o `select_project_text`, o configurado con
 `set_mention_configuration`) y hasta 100 de sus equipos planificados. Un
-recurso adjunto `aleska://projects/...` identifica proyecto y equipo, pero
+recurso adjunto de ALESKAData identifica proyecto y equipo, pero
 **no confirma** el proyecto del chat: si no hay proyecto confirmado o no
 coincide, abre el selector como en el paso 2. Con el proyecto confirmado, usa
 el `equipmentId` adjunto y resuelve la aplicación con `list_applications`.
