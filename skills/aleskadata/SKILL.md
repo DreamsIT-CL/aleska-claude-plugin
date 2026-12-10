@@ -37,7 +37,7 @@ por el usuario en esta conversación.
   la elección en cada nivel y valida con `select_project_text`, con
   `confirmedByUser` en verdadero.
 - No elijas por el usuario aunque haya una sola opción. No deduzcas el
-  proyecto del perfil, de una mención `@` ni de otro chat. Reutiliza la
+  proyecto del perfil, de una mención ni de otro chat. Reutiliza la
   selección confirmada mientras siga en esta conversación; para cambiarla,
   vuelve a abrir el selector.
 
