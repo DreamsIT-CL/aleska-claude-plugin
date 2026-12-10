@@ -1,7 +1,7 @@
 {
   "name": "aleskadata",
   "displayName": "ALESKAData",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Consulta proyectos, equipos, inspecciones y reportes autorizados de ALESKAData mediante su MCP remoto con OAuth.",
   "author": {
     "name": "Esteban Fuentealba"
