@@ -60,13 +60,14 @@ tienen alternativa en texto para Claude Code:
 
 | Pregunta | Con vistas | Sin vistas |
 | --- | --- | --- |
+| Cuenta conectada | `get_profile` | igual |
 | WhatsHappening · Estado de equipos como tarjetas | `show_planned_equipment_status_board` | `get_equipments_by_status` |
 | Equipos y partes | `get_equipment_tree` | `list_equipment`, `list_planned_parts` |
 | Matriz TML de un método | `get_tml_table` | `get_tml_table_text` |
 | FlightInformation TML | `get_tml_flight_information` | igual (también en móvil) |
 | Resumen, estados, atrasos, RER abiertos | `get_project_summary` | igual |
 | Detalle, logística, plan de inspección | `get_equipment_detail`, `get_equipment_logistics`, `get_inspection_plan` | igual |
-| RER / flashes y documentos | `list_flashes` → `get_flash_detail` → `get_flash_pdf`, `get_flash_attachments_zip`, `get_flash_consolidated_pdf` | igual |
+| RER / flashes y documentos | `list_flashes` → `get_flash_detail` → `list_flash_attachments`, `get_flash_pdf`, `get_flash_attachments_zip`, `get_flash_consolidated_pdf` | igual |
 | Avance y reportes de turno | `get_work_progress`, `list_shift_report_configurations`, `get_shift_report_pdf` | igual |
 
 Reglas:

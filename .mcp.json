@@ -6,7 +6,7 @@
       "oauth": {
         "clientId": "aleska-mcp-claude",
         "callbackPort": 14560,
-        "scopes": "aleska.read offline_access"
+        "scopes": "aleska_read offline_access"
       }
     }
   }
