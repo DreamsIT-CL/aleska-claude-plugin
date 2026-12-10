@@ -1,16 +1,19 @@
 {
   "name": "aleskadata",
   "displayName": "ALESKAData",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Consulta proyectos, equipos, inspecciones y reportes autorizados de ALESKAData mediante su MCP remoto con OAuth.",
   "author": {
     "name": "Esteban Fuentealba"
   },
   "homepage": "https://aleskadata.com/",
   "license": "MIT",
-  "keywords": ["aleskadata", "iqs", "inspecciones", "tml", "mcp"],
-  "documentationUrl": "https://aleskadata.com/",
-  "supportUrl": "https://aleskadata.com/contacto/",
-  "privacyPolicyUrl": "https://app.aleskadata.com/privacy-policy.html",
-  "termsOfServiceUrl": "https://app.aleskadata.com/tos.html"
+  "keywords": [
+    "aleskadata",
+    "iqs",
+    "inspecciones",
+    "tml",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://app.aleskadata.com/privacy-policy.html"
 }
